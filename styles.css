@@ -1,0 +1,179 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.clock-dial{
+    width: 500px;
+    height: 500px;
+    border: 20px solid #4419e0;
+    border-radius: 50%;
+    margin: 50px 410px;
+    position: relative;
+}
+
+.clock-dial,.container{
+    background-color: greenyellow;
+}
+
+.pointer{
+    width: 20px;
+    height: 20px;
+    top: 240px;
+    left: 240px;
+    position: absolute;
+    border-radius: 50%;
+    background-color: black;
+}
+
+.hour{
+    font-size: 30px;
+    font-weight: bold;
+    color: darkgreen;
+    position: absolute;
+}
+
+.hr-1{
+    top: 40px;
+    right: 130px;
+}
+
+.hr-2{
+    top: 125px;
+    right: 45px;
+}
+
+.hr-3{
+    top: 235px;
+    right: 10px;
+}
+
+.hr-4{
+    top: 345px;
+    right: 45px;
+}
+
+.hr-5{
+    top: 430px;
+    right: 130px;
+}
+
+.hr-6{
+    bottom: 10px;
+    left: 240px;
+}
+
+.hr-7{
+    top: 430px;
+    left: 130px;
+}
+
+.hr-8{
+    top: 345px;
+    left: 45px;
+}
+
+.hr-9{
+    top: 235px;
+    left: 10px;
+}
+
+.hr-10{
+    top: 125px;
+    left: 45px;
+}
+
+.hr-11{
+    top: 40px;
+    left: 130px;
+}
+
+.hr-12{
+    top: 10px;
+    left: 235px;
+}
+
+.minute-hand-wrapper{
+    width: 400px;
+    height: 400px;
+    top: 50px;
+    left: 50px;
+    position: absolute;
+    border-radius: 50%;
+    background: purple;
+
+}
+
+.hour-hand-wrapper{
+    width: 300px;
+    height: 300px;
+    top: 100px;
+    left: 100px;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.second-hand-wrapper{
+    width: 350px;
+    height: 350px;
+    top: 75px;
+    left: 75px;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.second-hand{
+    position: relative;
+}
+
+.second-hand .hand{
+    width: 2px;
+    height: 175px;
+    left: 174px;
+    position: absolute;
+    background: black;
+}
+
+.minute-hand{
+    position: relative;
+}
+
+.minute-hand .hand{
+    width: 4px;
+    height: 200px;
+    left: 198px;
+    position: absolute;
+    background-color: blue;
+}
+
+.minute-hand .arrow{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(9, 10, 6);
+    position: absolute;
+    transform: rotate(180deg);
+    left: 190px;
+    top: -7px;
+}
+
+.hour-hand{
+    position: relative;
+}
+
+.hour-hand .hand{
+    width: 4px;
+    height: 150px;
+    left: 148px;
+    position: absolute;
+    background-color: yellow;
+}
+
+.hour-hand .arrow{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(9, 10, 6);
+    position: absolute;
+    transform: rotate(180deg);
+    top: -7px;
+    left: 140px;
+}
+
